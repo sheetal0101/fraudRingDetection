@@ -7,3 +7,8 @@ joblib>=1.1.1
 torch>=2.1
 torch-geometric>=2.5
 xgboost>=2.0
+ipython
+python-docx
+nbformat
+pyvis
+scipy
